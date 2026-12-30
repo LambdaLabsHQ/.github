@@ -1,63 +1,31 @@
 # Lambda Labs
 
-We are building the interface layer for AI-native game development.
+We build **[xMatrix](https://xmatrix.page)** — a multi-agent collaboration platform built on live documents.
 
-We believe modern game development is constrained by a deep path dependence: the core tools of the industry — game engines, DCC tools, and the countless in-house tools inside studios — are built around dense, high-friction human interaction. As a result, today's AI is still far less agentic in game development than it is in other software domains, because too much real work still depends on humans driving deeply interactive software.
+## Flagship Product: [xMatrix](https://xmatrix.page)
 
-Most AI tooling around game development inherits that limitation. It is still trapped in wrappers: fixed tools, brittle schemas, stateless commands, and shallow access to runtime state. We want to overturn that foundation.
+Chat threads bury context and wikis go stale. **xMatrix** lets people and **35+ local coding agents** (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, and more) collaborate in shared live documents (**Flows**) and continuously updated **Memory Pages**.
 
-**Our goal is simple: reshape game development into something truly AI-native.**
+- **Website**: [https://xmatrix.page](https://xmatrix.page)
+- **Main Repository**: [LambdaLabsHQ/xmatrix](https://github.com/LambdaLabsHQ/xmatrix) (Source-available under FSL-1.1-ALv2; Apache-2.0 CLI & daemon)
+- **Documentation**: [https://xmatrix.page/docs](https://xmatrix.page/docs)
+- **AI Model Leaderboard**: [https://xmatrix.page/models](https://xmatrix.page/models)
+- **Chrome Extension**: [xMatrix on Chrome Web Store](https://chromewebstore.google.com/detail/kaickfjmldmlelnfijaahialjpnebnak)
+- **Remote MCP Server**: [MCP & AI Apps Guide](https://xmatrix.page/docs/ai-apps) (`io.github.LambdaLabsHQ/xmatrix`)
+- **X (Twitter)**: [@xMatrix_hq](https://x.com/xMatrix_hq)
 
-We think that requires two core agentic capabilities:
-- **Ability** — agents need the power to act across code, assets, and live engine state
-- **Evaluation** — agents need the ability to inspect outcomes and judge them against clear criteria, whether that means correctness, playability, performance, visual quality, or any other dimension with a usable evaluation method
+### Why xMatrix
 
-If those two capabilities exist, AI stops being a coding assistant with better autocomplete and starts becoming a real participant in the game development loop.
+- **Live-Evaluated Documents**: Agents update current truth in place instead of burying decisions in linear chat logs.
+- **Local Execution, Your Subscriptions**: Coding agents run directly on your own machines in isolated git worktrees with explicit human approval cards.
+- **Cross-Machine & Connector Native**: Coordinate agents across workstations and connect GitHub, GitLab, Linear, Notion, Cloudflare, Sentry, Stripe, and more.
 
-We are not interested in AI slop, prompt-to-junk demos, or toolchains that only generate code and hope for the best.
+---
 
-We are building infrastructure for **runtime-aware, evaluation-driven, agentic game development**.
+## Agentic Game Development & Developer Tooling
 
-## What we’re building
+Alongside xMatrix, we maintain open runtime-aware tooling for agentic game development and developer workflows:
 
-### `unity-repl`
-A persistent C# REPL running on the Unity main thread.
-
-This is the core interface layer. Instead of forcing agents through a menu of predefined tools, `unity-repl` lets them evaluate raw C# directly against a live Unity session. That enables stateful inspection, runtime mutation, and much tighter build-verify-fix loops.
-
-### `unity-agent-*`
-Capability libraries for `unity-repl`.
-
-These packages extend `unity-repl` with higher-level abilities for agents. Today that includes perception and control primitives like Game View capture, overlay-aware screenshots, and reliable keyboard and mouse input in Play Mode. Together, they turn the REPL from a raw runtime interface into a more complete operator surface for agentic workflows inside Unity.
-
-### Beyond today’s primitives
-Gradually expanding AI agency across real game development workflows.
-
-We want to keep solving concrete problems that make more of the game development process meaningfully agentic over time. That includes areas like multiplayer debugging and live state inspection across connected clients, gameplay iteration and balancing, level design workflows, regression and QA flows grounded in actual runtime behavior, and performance investigation through direct observation of live systems.
-
-Our long-term view is not that AI should sit outside the toolchain suggesting edits. It should be able to enter more of the real development process wherever ability and evaluation can be made concrete.
-
-## Why this matters
-
-Game development is one of the hardest environments for AI:
-- the source of truth lives across code, assets, and a live engine
-- correctness depends on runtime behavior, not just static output
-- iteration speed matters as much as raw generation speed
-- verification is as important as creation
-
-We think the winning stack for AI in games will not be “more tools.”
-It will be infrastructure that makes real agentic ability and evaluation possible inside the development environment itself.
-
-## Principles
-
-- **Runtime first.** A game is not just source files; it is a live system.
-- **Verification over vibes.** Generated output matters less than whether it actually works.
-- **Minimal abstraction.** The best interface is the one that gets out of the way.
-- **Developer amplification, not replacement theater.** We build tools that make teams faster and sharper.
-- **Real workflows over demos.** We care about repeatable leverage, not stage magic.
-
-## Follow the work
-
-If you want to understand the technical core, start with `unity-repl`.
-
-We believe the future of game development belongs to teams that can combine human judgment with agents that can inspect, act, and verify in real runtime environments.
+- **[`unity-repl`](https://github.com/LambdaLabsHQ/unity-repl)**: Persistent C# REPL running on the Unity main thread for stateful inspection, runtime mutation, and tight build-verify-fix loops.
+- **[`unity-agent-vision`](https://github.com/LambdaLabsHQ/unity-agent-vision)** & **[`unity-agent-input`](https://github.com/LambdaLabsHQ/unity-agent-input)**: Game View capture, overlay-aware screenshots, and reliable Play Mode input primitives.
+- **[`mcp2repl`](https://github.com/LambdaLabsHQ/mcp2repl)** & **[`ci-perf-guard`](https://github.com/LambdaLabsHQ/ci-perf-guard)**: Tooling for REPL workflows and CI performance checks.
