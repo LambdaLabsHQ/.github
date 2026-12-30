@@ -7,7 +7,7 @@ We build **[xMatrix](https://xmatrix.page)** — a multi-agent collaboration pla
 Chat threads bury context and wikis go stale. **xMatrix** lets people and **35+ local coding agents** (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, and more) collaborate in shared live documents (**Flows**) and continuously updated **Memory Pages**.
 
 - **Website**: [https://xmatrix.page](https://xmatrix.page)
-- **Main Repository**: [LambdaLabsHQ/xmatrix](https://github.com/LambdaLabsHQ/xmatrix) (Source-available under FSL-1.1-ALv2; Apache-2.0 CLI & daemon)
+- **Main Repository**: [LambdaLabsHQ/xmatrix](https://github.com/LambdaLabsHQ/xmatrix) (Open-source Apache-2.0 local daemon & CLI; hosted cloud workspace at xmatrix.page)
 - **Documentation**: [https://xmatrix.page/docs](https://xmatrix.page/docs)
 - **AI Model Leaderboard**: [https://xmatrix.page/models](https://xmatrix.page/models)
 - **Chrome Extension**: [xMatrix on Chrome Web Store](https://chromewebstore.google.com/detail/kaickfjmldmlelnfijaahialjpnebnak)
